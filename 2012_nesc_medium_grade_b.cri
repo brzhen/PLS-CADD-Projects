@@ -1,0 +1,612 @@
+TYPE='CRI FILE' VERSION='89' UNITS='US' SOURCE='PLS-CADD Version 15.58' USER='Power Line Systems, Inc.' FILENAME='C:\Users\Public\Documents\PLS\PLS_CADD\examples\projects\Website Criteria (Revised)\2012_nesc_medium_grade_b.CRI'
+1 ; m_iStringingDataWindDir
+I ; m_cStringingDataCondition
+60 Deg F
+; weather
+23
+'NESC Medium District Loading (250B)' 0.2 0.00256 4 0.25 0 57 15 1 15 15 1 'None' '1' '1'
+'NESC Extreme Wind (250C)' 0 0.00256 20.736 0 0 0 60 1 60 60 1 'NESC 2012' '1' 'NESC 2012'
+'NESC Concurrent Ice and Wind (250D)' 0 0.00256 2.304 0.75 0 57 15 1 15 15 1 'None' '1' '1'
+'Extreme Ice' 0 0.00256 0 0.5 0 57 30 1 30 30 1 'None' '1' '1'
+'Cold Uplift' 0 0.00256 0 0 0 0 -5 1 -5 -5 1 'None' '1' '1'
+'Maximum Operating' 0 0.00256 0 0 0 0 212 1 90 212 1 'None' '1' '1'
+'NESC Tension Limit (261H1b)' 0 0.00256 0 0 0 0 15 1 15 15 1 'None' '1' '1'
+'NESC Blowout 6PSF' 0 0.00256 6 0 0 0 60 1 60 60 1 'None' '1' '1'
+'No Wind (SWING 1)' 0 0.00256 0 0 0 0 60 1 60 60 1 'None' '1' '1'
+'Moderate Wind (SWING 2)' 0 0.00256 6 0 0 0 32 1 32 32 1 'None' '1' '1'
+'Moderate Wind (SWING 3)' 0 0.00256 6 0 0 0 60 1 60 60 1 'None' '1' '1'
+'High Wind (SWING 4)' 0 0.00256 20.736 0 0 0 60 1 60 60 1 'None' '1' '1'
+'GALLOPING (SWING)' 0 0.00256 2 0.5 0 57 32 1 32 32 1 'None' '1' '1'
+'GALLOPING (SAG)' 0 0.00256 0 0.5 0 57 32 1 32 32 1 'None' '1' '1'
+'-20 Deg F' 0 0.00256 0 0 0 0 -20 1 -20 -20 1 'None' '1' '1'
+'0 Deg F' 0 0.00256 0 0 0 0 0 1 0 0 1 'None' '1' '1'
+'30 Deg F' 0 0.00256 0 0 0 0 30 1 30 30 1 'None' '1' '1'
+'32 Deg F 1/2 Inch Ice' 0 0.00256 0 0.5 0 57 32 1 32 32 1 'None' '1' '1'
+'60 Deg F' 0 0.00256 0 0 0 0 60 1 60 60 1 'None' '1' '1'
+'90 Deg F' 0 0.00256 0 0 0 0 90 1 90 90 1 'None' '1' '1'
+'120 Deg F' 0 0.00256 0 0 0 0 120 1 90 120 1 'None' '1' '1'
+'167 Deg F' 0 0.00256 0 0 0 0 167 1 90 167 1 'None' '1' '1'
+'212 Deg F' 0 0.00256 0 0 0 0 212 1 90 212 1 'None' '1' '1'
+; cable_tension1
+5
+I 60 'NESC Medium District Loading (250B)' 0 0
+''
+I 80 'NESC Extreme Wind (250C)' 0 0
+''
+I 80 'NESC Concurrent Ice and Wind (250D)' 0 0
+''
+I 35 'NESC Tension Limit (261H1b)' 0 0
+''
+C 25 'NESC Tension Limit (261H1b)' 0 0
+''
+; autosag1
+5
+I 60 'NESC Medium District Loading (250B)' 0 0
+''
+I 80 'NESC Extreme Wind (250C)' 0 0
+''
+I 80 'NESC Concurrent Ice and Wind (250D)' 0 0
+''
+I 35 'NESC Tension Limit (261H1b)' 0 0
+''
+C 25 'NESC Tension Limit (261H1b)' 0 0
+''
+; struct_wgtspan
+3
+I 'NESC Extreme Wind (250C)'
+I 'Cold Uplift'
+I 'NESC Medium District Loading (250B)'
+; struct_wndwgtspan_report
+5
+I 'NESC Medium District Loading (250B)'
+I 'NESC Extreme Wind (250C)'
+I 'NESC Concurrent Ice and Wind (250D)'
+I 'Cold Uplift'
+I 'Extreme Ice'
+20 ; Groups
+'All' 'Built in group that all structures belong to' 1 0 0 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'Has DE' 'At least one dead end set on structure' 1 0 1 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'No DE' 'No dead end sets on structure' 1 0 2 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'All sets DE' 'All sets on structure are dead end' 1 0 3 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'Not all sets DE' 'At least one set on structure is not dead end' 1 0 4 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'Angle' 'Structure near nonzero line angle' 1 0 0 2 0 0 0 0 0 59 0.100584 0 0 0 0 0 0 0 0 0 0 ''
+0
+'PLS-POLE' 'PLS-POLE created structure' 1 1 0 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'PLS-POLE has DE' 'PLS-POLE created structure with at least one dead end set' 1 1 1 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'PLS-POLE no DE' 'PLS-POLE created structure without any dead end sets' 1 1 2 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'PLS-POLE angle' 'PLS-POLE created structure near nonzero line angle' 1 1 0 2 0 0 0 0 0 59 0.100584 0 0 0 0 0 0 0 0 0 0 ''
+0
+'TOWER' 'TOWER created structure' 1 2 0 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'TOWER has DE' 'TOWER created structure with at least one dead end set' 1 2 1 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'TOWER no DE' 'TOWER created structure without any dead end sets' 1 2 2 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'TOWER angle' 'TOWER created structure near nonzero line angle' 1 2 0 2 0 0 0 0 0 59 0.100584 0 0 0 0 0 0 0 0 0 0 ''
+0
+'Grade B' 'Grade B Construction' 1 0 0 0 0 0 0 2 0 59 0.1 0 0 0 0 0 0 0 0 0 0 'Grade C', 'Grade C Crossing'
+0
+'Grade C' 'Grade C Construction' 0 0 0 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'Grade C Crossing' 'Grade C Crossing Construction' 0 0 0 0 0 0 0 0 0 59 0.1 0 0 0 0 0 0 0 0 0 0 ''
+0
+'Grade B All sets DE' 'Grade B Construction All Sets DE' 1 0 3 0 0 0 0 2 0 59 0.1 0 0 0 0 0 0 0 0 0 0 'Grade C', 'Grade C Crossing'
+0
+'Grade C All sets DE' 'Grade C All Sets DE' 1 0 3 0 0 0 0 1 0 59 0.1 0 0 0 0 0 0 0 0 0 0 'Grade C'
+0
+'Grade C Xing All sets DE' 'Grade C Construction Crossing All Sets DE' 1 0 3 0 0 0 0 1 0 59 0.1 0 0 0 0 0 0 0 0 0 0 'Grade C Crossing'
+0
+; struct_loads
+70
+I 0 0.000000 1.5 2.5 1.65 1.5 1 0.65 1 0 0 0.9 0.65 0.65 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE B NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B
+I 1 0.000000 1.5 2.5 1.65 1.5 1 0.65 1 0 0 0.9 0.65 0.65 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE B NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B
+I 0 0.000000 1 2.5 1.65 1 1 0.65 1 0 0 0.9 0.65 0.65 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE B Uplift NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B
+I 1 0.000000 1 2.5 1.65 1 1 0.65 1 0 0 0.9 0.65 0.65 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE B Uplift NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE B NA+' 1 0 0 'NESC 2012' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE B NA-' 1 0 0 'NESC 2012' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE B NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE B NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B
+I 0 0.000000 1.9 1.75 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C
+I 1 0.000000 1.9 1.75 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C
+I 0 0.000000 1 1.75 1.3 1 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C Uplift NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C
+I 1 0.000000 1 1.75 1.3 1 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C Uplift NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C
+I 0 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C NA+' 1 0 0 'NESC 2012' 0 0 '' -1 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C
+I 1 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C NA-' 1 0 0 'NESC 2012' 0 0 '' -1 0 'Back+Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C
+I 0 0.000000 1.9 2.2 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C XING NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Crossing
+I 1 0.000000 1.9 2.2 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C XING NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Crossing
+I 0 0.000000 1 2.2 1.3 1 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C XING Uplift NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Crossing
+I 1 0.000000 1 2.2 1.3 1 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C XING Uplift NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Crossing
+I 0 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C XING NA+' 1 0 0 'NESC 2012' 0 0 '' -1 0 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Crossing
+I 1 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C XING NA-' 1 0 0 'NESC 2012' 0 0 '' -1 0 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Crossing
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C XING NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Crossing
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C XING NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Crossing
+I 0 0.000000 1 1 1 1 0 0 0 0 0 0 0 0 1 1 0 'NESC Medium District Loading (250B)' 'RULE 277 Insulators NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All
+I 1 0.000000 1 1 1 1 0 0 0 0 0 0 0 0 1 1 0 'NESC Medium District Loading (250B)' 'RULE 277 Insulators NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All
+I 0 0.000000 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0 'Extreme Ice' 'Extreme Ice NA+' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All
+I 1 0.000000 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0 'Extreme Ice' 'Extreme Ice NA-' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All
+I 0 0.000000 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0 'Cold Uplift' 'Uplift' 1 0 0 'Wind on Face' 0 0 '' -1 0 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All
+I 9 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 261A' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Back+Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All
+I 0 0.000000 1.5 2.5 1.65 1.5 1 0.65 1 0 0 0.9 0.65 0.65 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE B NA+ DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 1 0.000000 1.5 2.5 1.65 1.5 1 0.65 1 0 0 0.9 0.65 0.65 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE B NA- DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 0 0.000000 1.5 2.5 1.65 1.5 1 0.65 1 0 0 0.9 0.65 0.65 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE B NA+ DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 1 0.000000 1.5 2.5 1.65 1.5 1 0.65 1 0 0 0.9 0.65 0.65 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE B NA- DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE B NA+ DE Back' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE B NA- DE Back' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE B NA+ DE Ahead' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE B NA- DE Ahead' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE B NA+ DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE B NA- DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE B NA+ DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE B NA- DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade B All sets DE
+I 0 0.000000 1.9 1.75 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C NA+ DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 1 0.000000 1.9 1.75 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C NA- DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 0 0.000000 1.9 1.75 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C NA+ DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 1 0.000000 1.9 1.75 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C NA- DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 0 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C NA+ DE Back' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 1 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C NA- DE Back' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 0 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C NA+ DE Ahead' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 1 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C NA- DE Ahead' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C NA+ DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C NA- DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C NA+ DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C NA- DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C All sets DE
+I 0 0.000000 1.9 2.2 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C XING NA+ DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 1 0.000000 1.9 2.2 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C XING NA- DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 0 0.000000 1.9 2.2 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C XING NA+ DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 1 0.000000 1.9 2.2 1.3 1.9 1 0.85 1 0 0 0.9 0.85 0.85 1 1 0 'NESC Medium District Loading (250B)' 'RULE 250B GRADE C XING NA- DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 0 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C XING NA+ DE Back' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 1 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C XING NA- DE Back' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 0 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C XING NA+ DE Ahead' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 1 0.000000 1 0.87 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Extreme Wind (250C)' 'RULE 250C GRADE C XING NA- DE Ahead' 1 0 0 'NESC 2012' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C XING NA+ DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C XING NA- DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 0 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C XING NA+ DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 1 0.000000 1 1 1 1 1 0.75 1 0 0 0.9 0.75 0.75 1 1 0 'NESC Concurrent Ice and Wind (250D)' 'RULE 250D GRADE C XING NA- DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+Grade C Xing All sets DE
+I 0 0.000000 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0 'Extreme Ice' 'Extreme Ice NA+ DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All sets DE
+I 1 0.000000 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0 'Extreme Ice' 'Extreme Ice NA- DE Back' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Ahead Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All sets DE
+I 0 0.000000 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0 'Extreme Ice' 'Extreme Ice NA+ DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All sets DE
+I 1 0.000000 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0 'Extreme Ice' 'Extreme Ice NA- DE Ahead' 1 0 0 'Wind on Face' 0 0 '' -1 1 'Back Spans' 7 10 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0 '' 0 0
+1 ; Number of groups
+All sets DE
+; struct_interact
+13
+I 'NESC Medium District Loading (250B)'
+I 'NESC Medium District Loading (250B)'
+I 'NESC Medium District Loading (250B)'
+I 'NESC Medium District Loading (250B)'
+I 'NESC Extreme Wind (250C)'
+I 'NESC Extreme Wind (250C)'
+I 'NESC Concurrent Ice and Wind (250D)'
+I 'NESC Concurrent Ice and Wind (250D)'
+I 'NESC Medium District Loading (250B)'
+I 'NESC Medium District Loading (250B)'
+I 'Extreme Ice'
+I 'Extreme Ice'
+I 'Cold Uplift'
+; vertical_clear
+7
+M 'NESC Medium District Loading (250B)'
+M 'NESC Extreme Wind (250C)'
+M 'NESC Concurrent Ice and Wind (250D)'
+M 'Maximum Operating'
+M 'Extreme Ice'
+I 'Cold Uplift'
+M 'NESC Blowout 6PSF'
+; phase_clear
+2
+C 'Maximum Operating'
+C 'Maximum Operating'
+; m_wcoInsulSwing
+4
+C 'No Wind (SWING 1)'
+I 'Moderate Wind (SWING 2)'
+C 'Moderate Wind (SWING 3)'
+C 'High Wind (SWING 4)'
+; m_wcoUplift
+4
+C 'No Wind (SWING 1)'
+I 'Moderate Wind (SWING 2)'
+C 'Moderate Wind (SWING 3)'
+C 'High Wind (SWING 4)'
+; DepartureAngle
+7
+M 'NESC Blowout 6PSF'
+M 'NESC Extreme Wind (250C)'
+M 'NESC Medium District Loading (250B)'
+M 'Maximum Operating'
+M 'Extreme Ice'
+I 'Cold Uplift'
+C '60 Deg F'
+'60 Deg F' ; Weather Case for Final After Creep
+; WC for final after load
+4
+'NESC Medium District Loading (250B)'
+
+'NESC Extreme Wind (250C)'
+
+'NESC Concurrent Ice and Wind (250D)'
+
+'Extreme Ice'
+
+0 ; old_global_section_display
+'Maximum Operating' ; Global Display Weather Case
+C ; old_global_section_display_condition
+0 ; old_global_section_color
+1 ; m_iDrawClearanceLineCenterAndSideProf
+0 ; clearance_voltage
+0 ; old_draw_all_phases
+C ; asce_terrain_type
+1 ; use_actual_max_tension
+1 ; true_weight_span
+42 4204
+Typical 2012 NESC C2-2012 Criteria File for PLS-CADD Created December 4, 2014 Version 13.20
+
+Assumed NESC Medium Combined Ice and Wind District Loading (Rule 250B)
+Assumed 90 MPH Extreme Wind Loading (Rule 250C); To be verified by the Engineer of Record
+Assumed 3/4" Extreme Ice with 30 MPH Concurrent Wind Loading (Rule 250D); To be verified by the Engineer of Record
+Assumed Maximum Operating Temperature of 212 F; To be verified by the Engineer of Record
+Assumed 1/2" Extreme Ice (Non-NESC); To be verified by the Engineer of Record
+Assumed Grade B Construction by default.  Grade C and Grade C Crossing can be assigned to structures manually using the
+Structure Groups as discussed in section 7.3.12.9 of the PLS-CADD manual ; To be verified by the Engineer of Record
+
+<<Illustration of NESC provisions include>>
+  > Combined Ice and Wind District Loading NESC Medium per Rule 250B, Page 191
+  > Extreme Wind Loading per Rule 250C, Page 191, Coefficients and Gust Response Factors per Equations in Tables 250-2 and 250-3
+  > Assumed 90 MPH Basic Wind Speed, 3 second Gust Wind Speed, Figure 250-2 Beginning on Page 195
+  > Grade B Construction "Method A" per Table 253-1, Page 212 and Table 261-1, Page 222
+  > Extreme Ice with Concurrent Wind Loading per Rule 250D, Page 193
+  > Assumed 3/4" Basic Ice Diameter with Concurrent 30 MPH Basic Wind Speed, Figure 250-3 Beginning on Page 199
+  > Cable Tension and Automatic Sagging Limits per Rule 261H1, Page 219
+   **** PLEASE NOTE - Many experts consider these limits to be high and could lead to severe aeolian vibration ****
+   **** PLS recommends checking with your cable manufacturer, damper manufacturer, and/or other standards for recommended values ****
+  > Insulator Mechanical Strengths per Rule 277, Page 228 - Important Note for Strength Check:
+   **** NESC Rule 277 specifically excludes Rule 253 Load Factors for checking the mechanical strength of insulators ****
+   **** This Criteria checks Insulators for ALL cases using a Strength Factor of 1.0 applied to insulator working load properties.  This may be considered conservative by some. **** 
+   **** When specifying the insulator strength properties in Components/Insulators in TOWER and PLS-POLE, 
+        the manufacturer`s recommended load capacities shall be used per NESC Table 277-1.  This is normally the RTL and RCL 
+        values published by the non-ceramic insulator manufacturers.  See IEEE Std 1572-2004 IEEE Guide for Application of 
+        Composite Line Post Insulators for further clarification. ****
+   **** Per Rule 277, the Engineer of Record should decide what "proper allowance" is for Rules 250C and 250D and modify load cases accordingly ****
+   **** User may prefer to add other specific load cases utilizing alternative Strength Factors ****
+   **** Coordination of Load Factors, Strength Factors, and Component strength properties is the responsibility of the Engineer of Record ****
+   **** See Tech Note at http://www.powline.com/products/nesc_insulators.html for additional discussion ****
+  > Structure Loads criteria includes typical Full Structure DE cases
+  > Structure Loads criteria includes longitudinal extreme wind check per Rule 261A1c(Page 214), Rule 261A2e(Page 215), and Rule 261A3d(Page215)
+
+POWER LINE SYSTEMS, INC. IS NOT RESPONSIBLE FOR THE ACCURACY OF THE CONTENT HEREIN OR RESULTS OBTAINED FROM ITS USE ON ANY PROJECT.
+THIS FILE IS PROVIDED FOR ILLUSTRATION ONLY.  CRITERIA SHOULD BE CHECKED AND MODIFIED AS NECESSARY BY THE AN ENGINEER IN RESPONSIBLE CHARGE,
+FAMILIAR WITH THE NESC AND LOCAL REQUIREMENTS OF THE AREA IN WHICH THE PROJECT IS LOCATED, AND ITS APPLICATION.
+ENGINEER OF RECORD MUST VERIFY EXTREME WIND, CONCURRENT ICE AND WIND, AND EXTREME ICE PARAMETERS FOR THEIR APPLICABLE REGION.
+ENGINEER OF RECORD MUST VERIFY MAXIMUM OPERATING CONDITION FOR THEIR APPLICABLE PROJECT
+ENGINEER OF RECORD MUST VERIFY CONDITIONS AND FACTORS USED FOR INSULATOR STRENGTH CHECKS
+ENGINEER OF RECORD MUST ADD ANY ADDITIONAL CRITERIA THAT MAY BE REQUIRED BEYOND THE NESC
+ENGINEER OF RECORD MUST REMOVE THIS DISCLAIMER AND MODIFY ALL NOTES ABOVE AS APPLICABLE WHEN ASSUMING CHARGE OF THIS CRITERIA
+CC 1 0 'GALLOPING (SWING)' 'GALLOPING (SAG)' ;galloping
+0 0 3 1.000000 0 0.000000 0.000000 0.000000 ; galloping
+0 ; m_iOuterStrandsCompression
+; cExportSapsSagsecLoads
+0
+0 ; iBogus
+0 ; iBogus
+0 ; dBogus
+0 ; dBogus
+0 ; dBogus
+2 ; iSapsLevel
+0 ; rgdStiffness[i][j]
+0 ; rgdStiffness[i][j]
+0 ; rgdStiffness[i][j]
+0 ; rgdStiffness[i][j]
+0 ; rgdStiffness[i][j]
+0 ; rgdStiffness[i][j]
+0 ; iNoL4Towers
+0 ; iNoL4Symetrical
+0 ; iStrippedL4Towers
+0 ; iNoL3Towers
+15.55555556 ; m_dDefaultWireTemp
+I ; m_cDefaultWireCondition
+6.894737931e+10 ; m_dACSRMaxCompressiveStress
+2 ; m_iUKNNATerrainType
+1 ; m_dUKNNAReliabilityLevelPartialFactor
+1 ; m_dUKNNAShapeFactor
+0 ; m_iUKNNAComputeGRFForInsulator
+2 ; m_iEN50341_2_9_2015_TerrainType
+1 ; m_dEN50341_2_9_2015_IceShapeFactor
+1 ; m_dEN50341_2_9_2015_ReliabilityLevelPartialFactor
+1 ; m_iEN50341_2_9_2015_DesignApproach
+10000 ; m_dEN50341_2_9_2015_HighAltitudeThreshold
+0.1 ; m_dSAPSWindPower
+10.0584 ; m_dSAPSWindRefHeight
+2 ; m_iCenelecTerrainType
+0 ; m_iCenelecOverrideZ0
+0 ; m_dCenelecZ0Override
+
+0 ; m_iCenelecLimitLm
+0 ; m_dCenelecMaxLm
+0 ; m_iCenelecGcOption
+0 ; m_iCenelecCicOption
+1 ; m_dCenelecCic
+B ; m_cIECTerrainType
+1 ; m_dIECIcedDragCoeff
+0 ; m_iIECApplyWindOnIce
+0 ; m_iSectionSortOrder
+100 ; m_dTPNZSecLenForLite
+2 ; m_dTPNZTerrainType
+1 ; m_dTPNZIcedDragCoeff
+1 ; m_dTPNZWindPressureUnitAction
+0 ; m_iSagTenReportFE
+-1.111111111 ; m_dStringChartTempStart
+21.11111111 ; m_dStringChartTempStop
+5.555555556 ; m_dStringChartTempInc
+I ; m_cStringChartCondition
+0 ; m_iStringChartIncludeConcentratedLoads
+3 ; m_nStringChartWaves
+1 ; m_dCB1IcedDragCoeff
+1 ; m_iCBTerrainTypeAndRegion
+1 ; m_iStrLoadsReportIncCri
+0 ; m_iStrLoadsReportIncSpanLoads
+1 ; m_iStrLoadsReportIncStructLoads
+0 ; m_iStrLoadsReportIncMoments
+1 ; m_iStrLoadsReportIncWind
+1 ; m_iStrLoadsReportIncJntLbl
+0 ; m_iStrLoadsReportIncSetPhase
+800 ; m_iStrLoadsReportPicWidth
+800 ; m_iStrLoadsReportPicHeight
+1 ; m_iStrLoadsReportIncWires
+0 ; m_iStrLoadsReportIncStructLoadsCondensed
+0 ; m_iStatnettLoadsReport
+0 ; m_iStrLoadsReportIncGroups
+-1 ; m_iStrCommentForWireWindVelFactor
+-1 ; m_iStrCommentForWireIceLoadFactor
+-1 ; m_iStrCommentForStrWindVelFactor
+0 ; m_iStrLoadsReportIncDebug
+-1 ; m_iStrCommentForWireIceThickFactor
+A ; m_cRussiaTerrainCategory
+1.6 ; m_dRussiaStructureGRF
+; Load Train
+0
+0 ; m_iLoadTrainPositionRestriction
+0 ; m_dClearanceLineVerticalBuffer
+1 ; m_iDrawClearanceLineSpikes
+0 ; iLowestWireOnly
+; Wire Clearance Line
+0
+
+1 ; m_iDisplayProfWireClearLine
+1 ; m_iDisplayPlanWireClearLine
+1 ; m_iDisplayPPProfWireClearLine
+1 ; m_iDisplayPPPlanWireClearLine
+; EN50341-3-9:2001 UK NNA, EN50341-2-9:2015 UK NNA and EN50341-2-9:2017 UK NNA Minimum and Maximum Ice Thickness Limits
+0
+1 ; m_iClearWindRamp
+; tree_clear
+2
+M 'NESC Blowout 6PSF'
+M 'Maximum Operating'
+1 ; iTreeGrowIn
+1 ; iTreeFall
+0 ; iTreeDbg
+1 ; iTreeReportGraphics
+0 ; iTreeMarkerSagLine
+0 ; iTreeMarkerWirePoints
+0 ; iTreeMarkerPointsConsidered
+0 ; iTreeRadial
+0 ; iTreeReportDest
+2 ; iTreeReportViolationsOnly
+300
+10 ; dTreeRootBallRadius
+0 ; dTreeReqFallClear
+3.048 ; dTreeMaxHorizSepForGround
+16711935 ; &rgbTreeFall
+65535 ; &rgbTreeFallInvalidGround
+255 ; &rgbTreeGrow
+0 ; m_iStatnettEnableBundleIceFactor
+5 ; m_dStatnettBundleMinIceLoad
+25 ; m_dStatnettBundleMaxIceLoad
+1 ; m_dStatnettBundleMinIceLoadFactor
+0.6 ; m_dStatnettBundleMaxIceLoadFactor
+0 ; m_iClearRadialCheck
+0 ; m_iClearReportType
+0 ; m_iClearReportItemizeByWC
+
+0 ; m_dMaxOffsetFromWire
+0 ; m_dClearTinMaxWireOffset
+0 ; m_dClearCenterlineStationInterval
+0 ; m_dClearTinStationInterval
+0 ; project->criteria.m_iDrawWireMarkersInClearanceCommands
+0 ; m_iClearOutlineViolationTriangles
+1 ; m_iClearReportGraphicsInReport
+0 ; m_iClearReportViolationsOnlyInReport
+0 ; m_iClearWireTin
+0 ; m_cClearanceDialogSettings.m_iClearSagLine1
+0 ; m_cClearanceDialogSettings.m_iClearClearBox
+2 ; m_cClearanceDialogSettings.m_emtViolationMarkers
+0 ; m_cClearanceDialogSettings.m_iWirePoints
+0 ; m_cClearanceDialogSettings.m_iClearPosConsidered
+1 ; m_iASNZS70002010TerrainTypeAndRegion
+1 ; m_dASNZS70002010IcedDragCoeff
+100 ; m_dASNZS70002010SecLenForLite
+1 ; m_bApplyNescConstantToEachIndependentWireAsPer2012
+1 ; m_dREE_RDD_223_2008_InsulWindPressureFactor
+1 ; m_iSapsModelChainedInsulatorsL2L3
+1 ; m_iSapsModelJumpers
+'C' 0 260 3.048 9.144 0.9144 1 1 1 1 1 0 0 2 ; rating parms
+
+1 1 1 
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 
+600 400 1 0
+300 400 1 0
+0.1745329252 ; m_dAngleIncrementeLCWD_360
+0 ; m_sldSectionLoadDistribution
+0 ; m_iUKNNAWindAdjustWithHeightVersion
+1 ; m_eIS802TerrainCategory
+1.2 ; m_dIS802GroundWireDragCoeff
+0 ; m_dIS802TemperatureForHeightAdjust
+0 ; m_iIS802HeightMode
+0 ; m_iCSAIceGroundWireMode
+1 ; m_dCSAIceGroundWireFactor
+1.3 ; m_dCSAIceSpatialFactor
+1.15 ; m_dCSAIceHeightFactor
+0 ; m_iCSAWantConductorSpecificAfterLoadWC
+0 ; m_iIsecTerrainType
+1 ; m_iSapsModelEnableL3L4SpanLimit
+2 ; m_iSapsModelL3L4Spans
+0 ; m_iCentroidWorksite
+0 ; m_iCentroidCreateMarkers
+0 ; m_iCentroidMinClearToWirLabel
+-1 ; m_iCentroidFC
+1 ; m_iCentroidZOption
+0 ; m_iCentroidCreateVegTin
+0 ; m_iCentroidSaveVegTin
+4.572 ; m_dCentroidMaxSep
+0 ; m_dCentroidMaxDelta
+0 ; m_iCentroidCreatePerimeter
+0 ; m_iCentroidExportVegTin
+1 1
